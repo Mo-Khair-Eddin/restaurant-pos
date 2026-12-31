@@ -19,7 +19,7 @@ def order_total(order, menu):
 
 
 def validate_order_item(item, quantity, menu):
-	"""Validate customer order.
+	"""Validate single order item.
 
 	Raises:
 		TypeError: If order quantity is not an integer
