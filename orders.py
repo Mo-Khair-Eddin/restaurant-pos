@@ -32,4 +32,4 @@ def validate_order_item(item, quantity, menu):
 	if quantity <= 0:
 		raise ValueError(f"Invalid quantity for {item}: must be positive integer, received {quantity}")
 	if item not in menu:
-		raise ValueError(item + " not in menu")
+		raise ValueError(f"{item} not in menu")
